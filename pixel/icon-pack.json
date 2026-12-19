@@ -42,8 +42,5 @@
     "celebi": "icons/celebi.png",
     "jirachi": "icons/jirachi.png",
     "shaymin": "icons/shaymin.png"
-  },
-  "leadAppearance": {
-    "randomColor": false
   }
 }

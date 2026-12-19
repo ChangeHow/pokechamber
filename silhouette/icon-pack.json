@@ -43,9 +43,7 @@
     "jirachi": "icons/jirachi.png",
     "shaymin": "icons/shaymin.png"
   },
-  "leadAppearance": {
-    "randomColor": true
-  },
+  "tint": true,
   "details": {
     "bulbasaur": "details/bulbasaur.png",
     "charmander": "details/charmander.png",
