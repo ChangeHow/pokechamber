@@ -5,887 +5,247 @@
     "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_forms.csv",
     "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species_names.csv"
   ],
-  "pixel": "Crop to nonzero alpha, except Goomy uses alpha >= 10 to exclude faint margin artifacts. Resize once with Lanczos3 to a 256 px long side.",
+  "pixel": "Crop to nonzero alpha, except Goomy uses alpha >= 10 to exclude faint margin artifacts. Resize once with Lanczos3 to a 128 px long side.",
   "icons": [
     {
       "id": "bulbasaur",
       "nationalDex": 1,
-      "nameZh": "妙蛙种子",
       "form": "bulbasaur",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
-      "sha256": "7233d8d8b03b5fa91d835a3069d25769155db93c9ef91b6066e215ed3895e9d8",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 36,
-        "width": 431,
-        "height": 402
-      },
-      "outputSize": [
-        256,
-        239
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
     },
     {
       "id": "charmander",
       "nationalDex": 4,
-      "nameZh": "小火龙",
       "form": "charmander",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
-      "sha256": "0c8e36e321cbd6578d0b669324edf6cb819f8e510dbac43cee22c4221db80b4d",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 46,
-        "top": 22,
-        "width": 382,
-        "height": 431
-      },
-      "outputSize": [
-        227,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
     },
     {
       "id": "squirtle",
       "nationalDex": 7,
-      "nameZh": "杰尼龟",
       "form": "squirtle",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
-      "sha256": "37cda7bf8ad6f4252d539aed3bd989a85c8cb0f8e9d815be12bad08c16f31fe9",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 29,
-        "top": 22,
-        "width": 417,
-        "height": 431
-      },
-      "outputSize": [
-        248,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
     },
     {
       "id": "chikorita",
       "nationalDex": 152,
-      "nameZh": "菊草叶",
       "form": "chikorita",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "sha256": "b4831391f48fa1eec088dad09a37090350236853a3a4f22972315d1f087d758a",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 72,
-        "top": 22,
-        "width": 330,
-        "height": 431
-      },
-      "outputSize": [
-        196,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png"
     },
     {
       "id": "cyndaquil",
       "nationalDex": 155,
-      "nameZh": "火球鼠",
       "form": "cyndaquil",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "sha256": "fa3633c757f9b7e1dfa898377fb20e6dbb91474025b753fae52645b22356db5d",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 73,
-        "width": 431,
-        "height": 329
-      },
-      "outputSize": [
-        256,
-        195
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png"
     },
     {
       "id": "totodile",
       "nationalDex": 158,
-      "nameZh": "小锯鳄",
       "form": "totodile",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
-      "sha256": "42ba1233588c7f70234672f3696c544e4fa15240714ebbbd2e48cff833ba1f9a",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 101,
-        "top": 22,
-        "width": 273,
-        "height": 431
-      },
-      "outputSize": [
-        162,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png"
     },
     {
       "id": "treecko",
       "nationalDex": 252,
-      "nameZh": "木守宫",
       "form": "treecko",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
-      "sha256": "eecfd2507ad6a4d32e074dbeaa7bdeb55938a97ff89cb878f5f13870357b9091",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 32,
-        "top": 22,
-        "width": 411,
-        "height": 431
-      },
-      "outputSize": [
-        244,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png"
     },
     {
       "id": "torchic",
       "nationalDex": 255,
-      "nameZh": "火稚鸡",
       "form": "torchic",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png",
-      "sha256": "2725e8ffcf7bc5b2c1dc99b25817261b865c06e150bdcaa08f16007c48effb7f",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 107,
-        "top": 22,
-        "width": 261,
-        "height": 431
-      },
-      "outputSize": [
-        155,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png"
     },
     {
       "id": "mudkip",
       "nationalDex": 258,
-      "nameZh": "水跃鱼",
       "form": "mudkip",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
-      "sha256": "9c53813ed963d5df84156ed48a023e1b9a4bddd4edae31fdd3e762c11bc89705",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 32,
-        "top": 22,
-        "width": 411,
-        "height": 431
-      },
-      "outputSize": [
-        244,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png"
     },
     {
       "id": "turtwig",
       "nationalDex": 387,
-      "nameZh": "草苗龟",
       "form": "turtwig",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
-      "sha256": "2fd7dfbbd0a81fef0d884d2efc2821a593e7192b6cd52599f7963e8ab6001146",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 83,
-        "top": 22,
-        "width": 308,
-        "height": 431
-      },
-      "outputSize": [
-        183,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png"
     },
     {
       "id": "chimchar",
       "nationalDex": 390,
-      "nameZh": "小火焰猴",
       "form": "chimchar",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
-      "sha256": "d5bb992a2b27c6f20ad5f4bbe32d2d85920a6f300e883b6a9923f4d20f723754",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 109,
-        "top": 22,
-        "width": 257,
-        "height": 431
-      },
-      "outputSize": [
-        153,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png"
     },
     {
       "id": "piplup",
       "nationalDex": 393,
-      "nameZh": "波加曼",
       "form": "piplup",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
-      "sha256": "8914c4beb5ca5f60a2ff4cd4d92de52a632f3b20cd656d64ce16cf412a4fe94c",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 93,
-        "top": 22,
-        "width": 288,
-        "height": 431
-      },
-      "outputSize": [
-        171,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
     },
     {
       "id": "rowlet",
       "nationalDex": 722,
-      "nameZh": "木木枭",
       "form": "rowlet",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
-      "sha256": "3f01bf45b33f9455a556d79d7e9c8ed11b8979d770fea6bf8b0a76da53c7cf23",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 78,
-        "top": 47,
-        "width": 319,
-        "height": 377
-      },
-      "outputSize": [
-        217,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png"
     },
     {
       "id": "fuecoco",
       "nationalDex": 909,
-      "nameZh": "呆火鳄",
       "form": "fuecoco",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
-      "sha256": "7d6312f093730bccbe75a12395a7f12a45b2f0bc7eabdb62fcf1367d0ee62fe4",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 53,
-        "top": 16,
-        "width": 366,
-        "height": 443
-      },
-      "outputSize": [
-        212,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png"
     },
     {
       "id": "pichu",
       "nationalDex": 172,
-      "nameZh": "皮丘",
       "form": "pichu",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
-      "sha256": "39eb139858374ae648455bcd7c8f4d6ccfd42355cd5e6abff3a14d1f6bd16314",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 49,
-        "top": 22,
-        "width": 377,
-        "height": 431
-      },
-      "outputSize": [
-        224,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png"
     },
     {
       "id": "pikachu",
       "nationalDex": 25,
-      "nameZh": "皮卡丘",
       "form": "pikachu",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
-      "sha256": "759ceafdb4b8d637dfcfe673cf672bc3c472354a3b2e7e0835d9cdcacd8d195d",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 35,
-        "width": 431,
-        "height": 405
-      },
-      "outputSize": [
-        256,
-        241
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
     },
     {
       "id": "eevee",
       "nationalDex": 133,
-      "nameZh": "伊布",
       "form": "eevee",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
-      "sha256": "33ea993d3478ee920062b0bf27792a045b3a2f75d941bdb8cb3912ef50b1fb44",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 62,
-        "top": 22,
-        "width": 351,
-        "height": 431
-      },
-      "outputSize": [
-        208,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
     },
     {
       "id": "azurill",
       "nationalDex": 298,
-      "nameZh": "露力丽",
       "form": "azurill",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/298.png",
-      "sha256": "9fecd669dd7fce1808ee137440b58e9ae37a412254b2d6f4ed4ded8659aaf465",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 51,
-        "top": 22,
-        "width": 373,
-        "height": 431
-      },
-      "outputSize": [
-        222,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/298.png"
     },
     {
       "id": "magikarp",
       "nationalDex": 129,
-      "nameZh": "鲤鱼王",
       "form": "magikarp",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
-      "sha256": "df8fc8a1d11083f25afa148484737b9d70dd2912a9f9f68913116612353ccf75",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 44,
-        "top": 22,
-        "width": 386,
-        "height": 431
-      },
-      "outputSize": [
-        229,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png"
     },
     {
       "id": "psyduck",
       "nationalDex": 54,
-      "nameZh": "可达鸭",
       "form": "psyduck",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
-      "sha256": "87110a75d9d9c67e0d82b912abcea3c25a96bc394e366812c65639ea1bacdf40",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 71,
-        "top": 22,
-        "width": 333,
-        "height": 431
-      },
-      "outputSize": [
-        198,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png"
     },
     {
       "id": "poliwag",
       "nationalDex": 60,
-      "nameZh": "蚊香蝌蚪",
       "form": "poliwag",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
-      "sha256": "cdec53c7b6558877cb600b4590206ed81c21dbbb8c7ded56791ff0bbc77d8d3a",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 68,
-        "width": 431,
-        "height": 338
-      },
-      "outputSize": [
-        256,
-        201
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png"
     },
     {
       "id": "shinx",
       "nationalDex": 403,
-      "nameZh": "小猫怪",
       "form": "shinx",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png",
-      "sha256": "1477253c6b2141e666d0d449210312d82dabae64420b2e98449c57efe63a816c",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 41,
-        "width": 431,
-        "height": 393
-      },
-      "outputSize": [
-        256,
-        233
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png"
     },
     {
       "id": "mareep",
       "nationalDex": 179,
-      "nameZh": "咩利羊",
       "form": "mareep",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png",
-      "sha256": "f9d95e43ad479c67b4a1b4c83910fc31a34a47d33a784cdb2b813ca3c7c9872b",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 59,
-        "top": 22,
-        "width": 356,
-        "height": 431
-      },
-      "outputSize": [
-        211,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png"
     },
     {
       "id": "togepi",
       "nationalDex": 175,
-      "nameZh": "波克比",
       "form": "togepi",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png",
-      "sha256": "f07f20755be6232738af651fccd2524c6dbb47590f7d06613124d539448fa3ee",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 37,
-        "top": 22,
-        "width": 400,
-        "height": 431
-      },
-      "outputSize": [
-        238,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png"
     },
     {
       "id": "jigglypuff",
       "nationalDex": 39,
-      "nameZh": "胖丁",
       "form": "jigglypuff",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
-      "sha256": "2d8fa64258727708417495b5ca4d28a148628d962709f58235b9e0837eb41365",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 33,
-        "width": 431,
-        "height": 408
-      },
-      "outputSize": [
-        256,
-        242
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
     },
     {
       "id": "aron",
       "nationalDex": 304,
-      "nameZh": "可可多拉",
       "form": "aron",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
-      "sha256": "53959466cbafc39f299491bc3ad055aea43d7b2d9f0c5620bc462f8e34960419",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 32,
-        "width": 431,
-        "height": 411
-      },
-      "outputSize": [
-        256,
-        244
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png"
     },
     {
       "id": "wailmer",
       "nationalDex": 320,
-      "nameZh": "吼吼鲸",
       "form": "wailmer",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/320.png",
-      "sha256": "2d70ebc4aa2a8000ba3ec8aa36a7e58e14d73c1c201ec344e672176bfe6dedeb",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 103,
-        "width": 431,
-        "height": 268
-      },
-      "outputSize": [
-        256,
-        159
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/320.png"
     },
     {
       "id": "phanpy",
       "nationalDex": 231,
-      "nameZh": "小小象",
       "form": "phanpy",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png",
-      "sha256": "4e502cba585959241c4d1a04f52082a37189abd8ebbe255d0bfb68d13240f475",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 31,
-        "width": 431,
-        "height": 413
-      },
-      "outputSize": [
-        256,
-        245
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png"
     },
     {
       "id": "larvitar",
       "nationalDex": 246,
-      "nameZh": "幼基拉斯",
       "form": "larvitar",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
-      "sha256": "fef8aa8f19faa550443930570b62283d8955e78564038beb53369fc71336297b",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 112,
-        "top": 22,
-        "width": 250,
-        "height": 431
-      },
-      "outputSize": [
-        148,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png"
     },
     {
       "id": "riolu",
       "nationalDex": 447,
-      "nameZh": "利欧路",
       "form": "riolu",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png",
-      "sha256": "5f5b983173bc197f4ddd93e3520dbb5fbbbaec29fa3d7e79fbb3efc6a278ed17",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 36,
-        "top": 22,
-        "width": 402,
-        "height": 431
-      },
-      "outputSize": [
-        239,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png"
     },
     {
       "id": "munchlax",
       "nationalDex": 446,
-      "nameZh": "小卡比兽",
       "form": "munchlax",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
-      "sha256": "5b4a9e2674871a347b6850c64fc7c4fa4465375ae7b8996e0e44cdf2491358fb",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 79,
-        "top": 22,
-        "width": 316,
-        "height": 431
-      },
-      "outputSize": [
-        188,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png"
     },
     {
       "id": "castform",
       "nationalDex": 351,
-      "nameZh": "飘浮泡泡",
       "form": "castform",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/351.png",
-      "sha256": "1b8c7552ca689af4787113caaa140f3f617c50156a398c670cfa109b1828abba",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 104,
-        "top": 22,
-        "width": 267,
-        "height": 431
-      },
-      "outputSize": [
-        159,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/351.png"
     },
     {
       "id": "dratini",
       "nationalDex": 147,
-      "nameZh": "迷你龙",
       "form": "dratini",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
-      "sha256": "0172fb6a0c44d0e748e679dc39195d662027aa170fd65ca98bc405eea184cc2d",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 28,
-        "width": 431,
-        "height": 419
-      },
-      "outputSize": [
-        256,
-        249
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png"
     },
     {
       "id": "gible",
       "nationalDex": 443,
-      "nameZh": "圆陆鲨",
       "form": "gible",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png",
-      "sha256": "4120a741e9d6fda1aa99991d1fa2058415fe51aa4cadd3a0a5c19f909e7aa71c",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 26,
-        "width": 431,
-        "height": 423
-      },
-      "outputSize": [
-        256,
-        251
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png"
     },
     {
       "id": "goomy",
       "nationalDex": 704,
-      "nameZh": "黏黏宝",
       "form": "goomy",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
-      "sha256": "c8cd709162e84b7a705d59692aa4ebfe374131ee63d445c0fd889380bdb0c658",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 22,
-        "width": 418,
-        "height": 415
-      },
-      "outputSize": [
-        256,
-        254
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png"
     },
     {
       "id": "dreepy",
       "nationalDex": 885,
-      "nameZh": "多龙梅西亚",
       "form": "dreepy",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/885.png",
-      "sha256": "918befdfb7d69ee5ee57b8d05a1e9a9db3ee51392d30997d0a513a76e317a2fc",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 39,
-        "top": 122,
-        "width": 404,
-        "height": 249
-      },
-      "outputSize": [
-        256,
-        158
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/885.png"
     },
     {
       "id": "mew",
       "nationalDex": 151,
-      "nameZh": "梦幻",
       "form": "mew",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
-      "sha256": "9991aee5181178b604b99aec636533b0c5a52a321ce246dd3b9c33243a342a64",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 25,
-        "top": 22,
-        "width": 425,
-        "height": 431
-      },
-      "outputSize": [
-        252,
-        256
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png"
     },
     {
       "id": "celebi",
       "nationalDex": 251,
-      "nameZh": "时拉比",
       "form": "celebi",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
-      "sha256": "31384fd45c2663c1e6ed94deeb8b16c7e2e0a5afb4eb8ea95fef175ab34308be",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 50,
-        "width": 431,
-        "height": 375
-      },
-      "outputSize": [
-        256,
-        223
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png"
     },
     {
       "id": "jirachi",
       "nationalDex": 385,
-      "nameZh": "基拉祈",
       "form": "jirachi",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png",
-      "sha256": "f44127b482aeab3472b124e64c08d4fd61f13a07a750ca4bb1a96bd2895f3422",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 75,
-        "width": 431,
-        "height": 325
-      },
-      "outputSize": [
-        256,
-        193
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png"
     },
     {
       "id": "shaymin",
       "nationalDex": 492,
-      "nameZh": "谢米",
       "form": "shaymin-land",
-      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
-      "sha256": "192ecc7767cba15ca1a06f355530a6a701bb724ee5f90005990c235a4de242f8",
-      "sourceSize": [
-        475,
-        475
-      ],
-      "crop": {
-        "left": 22,
-        "top": 54,
-        "width": 431,
-        "height": 366
-      },
-      "outputSize": [
-        256,
-        217
-      ]
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png"
     }
   ]
 }

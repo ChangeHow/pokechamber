@@ -1,6 +1,6 @@
 # PokeChamber
 
-PokeChamber adds 40 Pokémon to OpenChamber's lead icons in two styles. **PokeChamber Pixel** keeps the original artwork colors. **PokeChamber Silhouette** uses the lead color, with highlights on selected icons.
+PokeChamber adds 40 Pokémon to OpenChamber's lead icons in two styles. **PokeChamber Pixel** keeps the original artwork colors. **PokeChamber Silhouette** uses the lead color, with colored detail layers.
 
 ## Install both packs
 
@@ -30,4 +30,4 @@ The icons use [PokéAPI's official artwork collection](https://github.com/PokeAP
 
 Pokémon and Pokémon character names are trademarks of Nintendo. PokeChamber is an unofficial project.
 
-[sources.json](sources.json) lists each image URL, Pokédex number, form and crop. The species names, numbers and forms come from [PokéAPI's data tables](https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv). See the [metadata license](POKEAPI-LICENSE.txt) for terms.
+[sources.json](sources.json) lists each image URL, Pokédex number and form. The species names, numbers and forms come from [PokéAPI's data tables](https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv). See the [metadata license](POKEAPI-LICENSE.txt) for terms.
