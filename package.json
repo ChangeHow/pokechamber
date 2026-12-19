@@ -1,0 +1,17 @@
+{
+  "name": "pokechamber",
+  "version": "1.0.0",
+  "private": true,
+  "openchamber": {
+    "apiVersion": 1,
+    "id": "pokechamber",
+    "name": "PokeChamber",
+    "icon": "image",
+    "contributes": {
+      "iconPacks": [
+        "pixel/icon-pack.json",
+        "silhouette/icon-pack.json"
+      ]
+    }
+  }
+}
