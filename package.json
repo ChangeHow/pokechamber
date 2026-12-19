@@ -1,12 +1,12 @@
 {
   "name": "pokechamber",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "openchamber": {
     "apiVersion": 1,
     "id": "pokechamber",
     "name": "PokeChamber",
-    "icon": "image",
+    "icon": "icon.svg",
     "contributes": {
       "iconPacks": [
         "pixel/icon-pack.json",
